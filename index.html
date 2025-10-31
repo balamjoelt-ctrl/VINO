@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viñedos de la Vid - Catálogo de Vinos</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f9f6f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #5a001a;
+            color: #fff;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        header h1 {
+            font-size: 36px;
+            letter-spacing: 1px;
+            margin: 0;
+        }
+
+        .products-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .product-card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: scale(1.02);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product-content {
+            padding: 20px;
+        }
+
+        .product-content h2 {
+            color: #5a001a;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .product-content p {
+            font-size: 15px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .price {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #a8072a;
+            font-size: 17px;
+        }
+
+        .buy-button {
+            display: inline-block;
+            background-color: #5a001a;
+            color: #fff;
+            padding: 10px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .buy-button:hover {
+            background-color: #8b0335;
+        }
+
+        footer {
+            background-color: #5a001a;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Viñedos de la Vid</h1>
+    </header>
+
+    <div class="products-container">
+
+        <!-- Vino Rosado -->
+        <div class="product-card">
+            <img src="rosado.jpeg" alt="Vino Rosado" class="product-image">
+            <div class="product-content">
+                <h2>Vino Rosado</h2>
+                <p><strong>Descripción:</strong> Botella de vino rosado 750ml.</p>
+                <p class="price">$115 la botella, $700 la caja de 6</p>
+                <a href="#" class="buy-button">Agregar al carrito</a>
+            </div>
+        </div>
+
+        <!-- Vino Espumoso -->
+        <div class="product-card">
+            <img src="espumoso.jpeg" alt="Vino Espumoso" class="product-image">
+            <div class="product-content">
+                <h2>Vino Espumoso</h2>
+                <p><strong>Descripción:</strong> Botella de vino espumoso 750ml.</p>
+                <p class="price">$115 la botella, $700 la caja de 6</p>
+                <a href="#" class="buy-button">Agregar al carrito</a>
+            </div>
+        </div>
+
+        <!-- Vino Blanco -->
+        <div class="product-card">
+            <img src="blanco.jpeg" alt="Vino Blanco" class="product-image">
+            <div class="product-content">
+                <h2>Vino Blanco</h2>
+                <p><strong>Descripción:</strong> Botella de vino blanco 750ml.</p>
+                <p class="price">$110 la botella, $666 la caja de 6</p>
+                <a href="#" class="buy-button">Agregar al carrito</a>
+            </div>
+        </div>
+
+        <!-- Vino Tinto -->
+        <div class="product-card">
+            <img src="tinto.jpeg" alt="Vino Tinto" class="product-image">
+            <div class="product-content">
+                <h2>Vino Tinto</h2>
+                <p><strong>Descripción:</strong> Botella de vino tinto 750ml.</p>
+                <p class="price">$100 la botella (no se venden cajas)</p>
+                <a href="#" class="buy-button">Agregar al carrito</a>
+            </div>
+        </div>
+
+        <!-- Vino Seco -->
+        <div class="product-card">
+            <img src="seco.jpeg" alt="Vino Seco" class="product-image">
+            <div class="product-content">
+                <h2>Vino Seco</h2>
+                <p><strong>Descripción:</strong> Botella de vino seco 750ml.</p>
+                <p class="price">$765 la botella, $4,600 la caja de 6</p>
+                <a href="#" class="buy-button">Agregar al carrito</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2025 Viñedos de la Vid. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
